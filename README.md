@@ -12,4 +12,5 @@ Waitmark is not open source. This page only holds the installer.
 Website: https://waitmark.com  
 Privacy: https://waitmark.com/privacy  
 Terms: https://waitmark.com/terms  
+
 Copyright Waitmark. All rights reserved.
